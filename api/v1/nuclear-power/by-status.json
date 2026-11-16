@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-09T23:46:13.746993+00:00",
+  "observed_at": "2026-11-16T23:43:53.131586+00:00",
   "groups": [
     {
       "status": "Decommissioning Completed",
@@ -8,8 +8,8 @@
     },
     {
       "status": "Operational",
-      "reactor_count": 418,
-      "net_electrical_capacity_mw": 380051.0
+      "reactor_count": 419,
+      "net_electrical_capacity_mw": 381222.0
     },
     {
       "status": "Permanent Shutdown",
@@ -23,8 +23,8 @@
     },
     {
       "status": "Under Construction",
-      "reactor_count": 77,
-      "net_electrical_capacity_mw": 80909.0
+      "reactor_count": 76,
+      "net_electrical_capacity_mw": 79738.0
     }
   ]
 }
