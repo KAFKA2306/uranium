@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "IAEA Power Reactor Information System (PRIS)",
-  "observed_at": "2026-11-16T23:43:53.131586+00:00",
+  "observed_at": "2026-11-24T02:10:23.072490+00:00",
   "event_count": 22,
   "events": [
     {
@@ -12,9 +12,9 @@
       "event_type": "commercial_operation",
       "event_at": "2026-01-01T00:00:00",
       "source_field": "commercial_operation_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 2170,
@@ -24,9 +24,9 @@
       "event_type": "construction_start",
       "event_at": "2026-01-16T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 285,
@@ -36,9 +36,9 @@
       "event_type": "restart_operation",
       "event_at": "2026-01-29T00:00:00",
       "source_field": "latest_restart_operation_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/IN",
-      "source_sha256": "55eb19b1fb19b8e92ea5e4bfd1ff4cfe3baf53c577ded0a7bc8738a25dcfb950"
+      "source_sha256": "1d9eb4fafe315971bb250755de8363440e535ee4caed022bc5829a62fedca400"
     },
     {
       "reactor_id": 1084,
@@ -48,9 +48,9 @@
       "event_type": "first_criticality",
       "event_at": "2026-02-03T00:00:00",
       "source_field": "first_criticality_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 1076,
@@ -60,9 +60,9 @@
       "event_type": "construction_start",
       "event_at": "2026-02-05T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/HU",
-      "source_sha256": "75ff6bc7bdcc5ec18face0ac04574024624ab04868ef5cf70759ebf81784b7ac"
+      "source_sha256": "7b0d97c8c48be5d2ea94e1aa8b7d36dde8bfb05828f0ff930028e8577f37ca61"
     },
     {
       "reactor_id": 1084,
@@ -72,9 +72,9 @@
       "event_type": "first_grid_connection",
       "event_at": "2026-02-13T00:00:00",
       "source_field": "first_grid_connection",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 1094,
@@ -84,9 +84,9 @@
       "event_type": "first_criticality",
       "event_at": "2026-02-14T00:00:00",
       "source_field": "first_criticality_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 293,
@@ -96,9 +96,9 @@
       "event_type": "construction_start",
       "event_at": "2026-03-01T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/IN",
-      "source_sha256": "55eb19b1fb19b8e92ea5e4bfd1ff4cfe3baf53c577ded0a7bc8738a25dcfb950"
+      "source_sha256": "1d9eb4fafe315971bb250755de8363440e535ee4caed022bc5829a62fedca400"
     },
     {
       "reactor_id": 294,
@@ -108,9 +108,9 @@
       "event_type": "construction_start",
       "event_at": "2026-03-01T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/IN",
-      "source_sha256": "55eb19b1fb19b8e92ea5e4bfd1ff4cfe3baf53c577ded0a7bc8738a25dcfb950"
+      "source_sha256": "1d9eb4fafe315971bb250755de8363440e535ee4caed022bc5829a62fedca400"
     },
     {
       "reactor_id": 1094,
@@ -120,9 +120,9 @@
       "event_type": "first_grid_connection",
       "event_at": "2026-03-12T00:00:00",
       "source_field": "first_grid_connection",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 2208,
@@ -132,9 +132,9 @@
       "event_type": "construction_start",
       "event_at": "2026-04-04T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 1084,
@@ -144,9 +144,9 @@
       "event_type": "commercial_operation",
       "event_at": "2026-04-19T00:00:00",
       "source_field": "commercial_operation_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 2193,
@@ -156,9 +156,9 @@
       "event_type": "construction_start",
       "event_at": "2026-04-22T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CA",
-      "source_sha256": "3e97f8404d716a0ccc3c7529dd4a461966c92423076563ea76ba1326317ad732"
+      "source_sha256": "42a54277afe49dadbe66f1544bce33388292c4f443314397750d1416b89dda12"
     },
     {
       "reactor_id": 903,
@@ -168,9 +168,9 @@
       "event_type": "commercial_operation",
       "event_at": "2026-04-27T00:00:00",
       "source_field": "commercial_operation_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/RU",
-      "source_sha256": "f4de6fbf010bf6da1bfa1e310a855a14db2f5a4b769a1c22f2ed2554cefbc659"
+      "source_sha256": "be621a594c43d59b94d620f61e8e719b2d47b4321d09afca6dff5804e2e9d127"
     },
     {
       "reactor_id": 2143,
@@ -180,9 +180,9 @@
       "event_type": "construction_start",
       "event_at": "2026-05-10T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 2207,
@@ -192,9 +192,9 @@
       "event_type": "construction_start",
       "event_at": "2026-05-29T00:00:00",
       "source_field": "construction_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/KR",
-      "source_sha256": "c6e61d5bfc4f652b3287f5f8a5b9d06a1008d59e3a0e9ceeb5500f3e84dd8fd6"
+      "source_sha256": "ff8fc74fd58644f6dabafe85be05083f0abc46056608923afc5c571bcd28a191"
     },
     {
       "reactor_id": 296,
@@ -204,9 +204,9 @@
       "event_type": "restart_operation",
       "event_at": "2026-06-06T00:00:00",
       "source_field": "latest_restart_operation_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/IN",
-      "source_sha256": "55eb19b1fb19b8e92ea5e4bfd1ff4cfe3baf53c577ded0a7bc8738a25dcfb950"
+      "source_sha256": "1d9eb4fafe315971bb250755de8363440e535ee4caed022bc5829a62fedca400"
     },
     {
       "reactor_id": 1091,
@@ -216,9 +216,9 @@
       "event_type": "first_criticality",
       "event_at": "2026-06-25T00:00:00",
       "source_field": "first_criticality_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 545,
@@ -228,9 +228,9 @@
       "event_type": "first_criticality",
       "event_at": "2026-08-06T00:00:00",
       "source_field": "first_criticality_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/SK",
-      "source_sha256": "e555a8ce4d4cd2c7438cff873704557632c8847b7b86513c630c5e9e022f79d6"
+      "source_sha256": "21ac7823e155b3fd037895eb5ae46f469a187179d8d0bc39645233180237595f"
     },
     {
       "reactor_id": 1105,
@@ -240,9 +240,9 @@
       "event_type": "first_criticality",
       "event_at": "2026-10-08T00:00:00",
       "source_field": "first_criticality_date",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 1105,
@@ -252,9 +252,9 @@
       "event_type": "first_grid_connection",
       "event_at": "2026-10-08T00:00:00",
       "source_field": "first_grid_connection",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/CN",
-      "source_sha256": "1b8e7b35a7ba5d4719a834127b535d354174462e50b34af169f87b17b4c885cf"
+      "source_sha256": "93c2e72a9e1d503c0a79764e5d78432856ff4bc0b4530c76b5ac4466f05b2491"
     },
     {
       "reactor_id": 545,
@@ -264,9 +264,9 @@
       "event_type": "first_grid_connection",
       "event_at": "2026-10-15T00:00:00",
       "source_field": "first_grid_connection",
-      "observed_at": "2026-11-16T23:43:53.131586+00:00",
+      "observed_at": "2026-11-24T02:10:23.072490+00:00",
       "source_url": "https://pris-stats.iaea.org/reactor/reactors-by-code/SK",
-      "source_sha256": "e555a8ce4d4cd2c7438cff873704557632c8847b7b86513c630c5e9e022f79d6"
+      "source_sha256": "21ac7823e155b3fd037895eb5ae46f469a187179d8d0bc39645233180237595f"
     }
   ]
 }
